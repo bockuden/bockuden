@@ -1,123 +1,148 @@
-# Hi, I'm Yehor Maksimov
+**English** | [Русский](https://github.com/bockuden/bockuden/blob/main/README.ru.md)
 
-I help teams build resilient automation and data systems that remain testable,
-observable, and recoverable under real-world failures.
+# Hi, I'm Yehor Maksymov 👋
 
-Senior .NET/Python engineer with 15+ years of professional C# experience.
-My public work spans browser automation, developer tooling, applied ML,
-and reproducible data pipelines.
+**Senior Software Engineer | Python & C# | Browser Automation | Distributed Systems | Applied ML**
 
-## Work with me
+I have over 15 years of professional software development experience, including designing client software for distributed automation systems serving tens of thousands of clients and processing millions of tasks daily.
 
-Available for part-time consulting and project-based work in:
+My primary interests are software reliability, browser automation, data engineering, algorithm development, and applied mathematics.
 
-- resilient browser and API automation
-- developer tooling for failure and recovery testing
-- reproducible data and applied-ML pipelines
+I currently work as a Software Engineer at [Marked as Fraud](https://markedasfraud.pro).
 
-I am not currently considering full-time roles.
+Open to international remote contracts, part-time consulting, and project-based work.
 
-- Email: [bockuden@gmail.com](mailto:bockuden@gmail.com)
-- Telegram: [@bockuden](https://t.me/bockuden)
+📧 [bockuden@gmail.com](mailto:bockuden@gmail.com) · 💬 [Telegram](https://t.me/bockuden) · 🌐 [Marked as Fraud](https://markedasfraud.pro)
 
-## Flagship open-source work
+## Featured open-source projects
 
 ### [Resilient Automation Test Stand](https://github.com/bockuden/resilient-automation-test-stand)
 
-A ready-to-run deterministic failure sandbox for Playwright, Selenium,
-scrapers, and HTTP automation workers.
+**Python · FastAPI · Docker · PyPI · pytest**
 
-It provides reproducible browser and API scenarios for transient `503`
-responses, permanent failures, delays, authentication, pagination, duplicate
-records, DOM changes, cancellation, and checkpoint recovery.
+A testing environment for reproducing real-world failures in browser automation and HTTP-based data collection.
 
-Each run is isolated by `run_id`, allowing the same failure sequence to be
-reproduced locally and in CI.
+I built this project to answer a practical engineering question.
 
-The project is distributed as a Python package and container image. It includes
-a CLI, a stable OpenAPI contract, automated compatibility checks, and runnable
-resilience examples.
+> How do you prove that an automation system can recover from failures before deploying it to production?
 
-[Repository](https://github.com/bockuden/resilient-automation-test-stand)
-· [PyPI](https://pypi.org/project/resilient-automation-test-stand/)
-· [Container](https://github.com/bockuden/resilient-automation-test-stand/pkgs/container/resilient-automation-test-stand)
-· [Resilience Challenge](https://github.com/bockuden/resilient-automation-test-stand/blob/main/CHALLENGE.md)
+The test stand provides reproducible scenarios involving HTTP failures, timeouts, authentication, pagination, duplicate records, DOM changes, cancellation, and checkpoint recovery.
 
-### [Resilient Browser Automation](https://github.com/bockuden/resilient-browser-automation)
+Each run is isolated, allowing identical failure sequences to be reproduced locally and in CI.
 
-A production-style .NET 10 and Playwright worker designed for interrupted jobs,
-repeated delivery, transient failures, DOM changes, duplicates, cancellation,
-and recovery from durable checkpoints.
+The project ships as a Python package and Docker image, with an OpenAPI contract, automated compatibility checks, and runnable examples.
 
-The project includes:
+[Repository](https://github.com/bockuden/resilient-automation-test-stand) · [PyPI](https://pypi.org/project/resilient-automation-test-stand/) · [Container](https://github.com/bockuden/resilient-automation-test-stand/pkgs/container/resilient-automation-test-stand) · [Resilience Challenge](https://github.com/bockuden/resilient-automation-test-stand/blob/main/CHALLENGE.md)
 
-- SQLite persistence and idempotent processing
-- bounded retries, concurrency, and per-target rate limiting
-- checkpoint-based resume after interruption
-- structured logging and OpenTelemetry metrics
-- screenshots, HTML snapshots, traces, and machine-readable failure evidence
-- unit, integration, and deterministic browser E2E tests
-- a reproducible Docker Compose demo
+### Resilient Browser Automation
 
-The worker is validated against a pinned release of the independently published
-[Resilient Automation Test Stand](https://github.com/bockuden/resilient-automation-test-stand).
+Two implementations of a browser automation worker designed to handle interrupted jobs, transient failures, changing web pages, and duplicate records.
 
-[Repository](https://github.com/bockuden/resilient-browser-automation)
-· [Release](https://github.com/bockuden/resilient-browser-automation/releases)
-· [Architecture](https://github.com/bockuden/resilient-browser-automation/blob/main/docs/architecture.md)
-· [Compatibility matrix](https://github.com/bockuden/resilient-browser-automation/blob/main/docs/compatibility-matrix.md)
+Both projects share a common testing environment, allowing me to compare concurrency models, resource management, and recovery strategies across Python and C#.
+
+#### [C# implementation](https://github.com/bockuden/resilient-browser-automation)
+
+**.NET 10 · Playwright · SQLite · OpenTelemetry**
+
+- Persistent checkpoints and interrupted job recovery.
+- Idempotent processing, bounded retries, and rate limiting.
+- Structured logging, operational metrics, and diagnostic traces.
+- Unit, integration, and browser-based E2E tests.
+
+[Repository](https://github.com/bockuden/resilient-browser-automation) · [Architecture](https://github.com/bockuden/resilient-browser-automation/blob/main/docs/architecture.md) · [Releases](https://github.com/bockuden/resilient-browser-automation/releases)
+
+#### [Python implementation](https://github.com/bockuden/resilient-browser-automation-python)
+
+**Python · asyncio · Playwright · SQLite · pytest**
+
+*Currently in development.*
+
+- Asynchronous browser lifecycle management.
+- Concurrent job execution and transactional persistence.
+- Browser failure classification and restart policies.
+- Cancellation, graceful shutdown, and recovery strategies.
+
+[Repository](https://github.com/bockuden/resilient-browser-automation-python) · [Roadmap](https://github.com/bockuden/resilient-browser-automation-python#roadmap) · [Issues](https://github.com/bockuden/resilient-browser-automation-python/issues)
 
 ### [Macro Event Telegram Alerts](https://github.com/bockuden/macro-event-telegram-alerts)
 
-A self-hosted Python and Docker service that sends Telegram reminders before
-significant U.S. macroeconomic events from official BLS, BEA, and Federal
-Reserve schedules. It uses no paid calendar API, keeps durable delivery state
-in SQLite, and is designed for reproducible deployment with secret-safe
-configuration and diagnostic logs.
+**Python · Telegram API · SQLite · Docker**
 
-[Repository](https://github.com/bockuden/macro-event-telegram-alerts)
-· [Releases](https://github.com/bockuden/macro-event-telegram-alerts/releases)
-· [Server deployment guide](https://github.com/bockuden/macro-event-telegram-alerts#deploy-on-a-linux-server-with-docker)
+A self-hosted notification service that collects macroeconomic event schedules from official U.S. government sources and delivers reminders through Telegram.
 
-## Security & Applied ML
+Includes persistent delivery tracking, duplicate prevention, diagnostic logging, automated testing, and Docker deployment without paid calendar APIs.
 
-### [FlowSentinel — PCAP Intrusion Detection & Anomaly Scoring](https://github.com/bockuden/pcap-intrusion-detection)
+[Repository](https://github.com/bockuden/macro-event-telegram-alerts) · [Releases](https://github.com/bockuden/macro-event-telegram-alerts/releases) · [Deployment guide](https://github.com/bockuden/macro-event-telegram-alerts#deploy-on-a-linux-server-with-docker)
 
-I built a reproducible, resource-aware PCAP analytics pipeline with
-leakage-aware validation, transparent model comparison, resumable data
-processing, and safe local scoring.
+## Machine learning & data engineering
 
-FlowSentinel converts multi-gigabyte CICIoT2023 captures into auditable
-packet-feature datasets, keeps TCP flows disjoint across train, validation,
-and test, and supports both supervised intrusion classification and
-benign-only anomaly scoring. The published benchmark compares tabular,
-neural, and unsupervised baselines without claiming unseen-capture
-generalization where the source data cannot support it.
+### [FlowSentinel — Network Intrusion Detection](https://github.com/bockuden/pcap-intrusion-detection)
 
-[Repository](https://github.com/bockuden/pcap-intrusion-detection)
-· [Release](https://github.com/bockuden/pcap-intrusion-detection/releases/tag/v0.1.0)
-· [Benchmark](https://github.com/bockuden/pcap-intrusion-detection/blob/main/docs/RESULTS_V0.1.0.md)
-· [Data card](https://github.com/bockuden/pcap-intrusion-detection/blob/main/docs/DATA_CARD.md)
+**Python · Machine Learning · Network Traffic Analysis · Anomaly Detection**
 
-## Applied research
+A machine learning pipeline for processing multi-gigabyte network captures and evaluating intrusion detection models.
 
-My research repositories emphasize explicit assumptions, evidence provenance,
-reproducible pipelines, and honest reporting of negative or inconclusive
-results.
+The project includes resource-efficient feature extraction, resumable processing, leakage-aware validation, and comparisons between traditional ML algorithms, neural networks, and unsupervised models.
 
-| Project | Research question | Approach | Current conclusion |
-| --- | --- | --- | --- |
-| [OpenAI 30 GW U.S. Grid Exposure Screen](https://github.com/bockuden/openai-30gw-grid-exposure) | How sensitive could U.S. balancing authorities be to different hypothetical allocations of 30 GW of compute load? | EIA data, scenario analysis, evidence ledger, data-quality audits, robustness checks, and reproducible offline builds | A dispersed load is modest relative to combined national peak, while concentrated deployment can create materially larger local exposure. This is an independent sensitivity study, not a siting or blackout forecast. |
-| [US Fertility, Housing, and Income Drivers](https://github.com/bockuden/us-fertility-housing-income) | How are housing costs, housing structure, income, and fertility associated across different levels of U.S. data? | State-year baseline, metro fixed-effects models, and SIPP household-panel analysis | Housing-related signals remain visible in richer panel designs, but the current evidence does not justify a simple causal claim. |
-| [Crypto Cointegration Stability Study](https://github.com/bockuden/crypto-cointegration-research) | Do highly correlated crypto perpetual pairs remain cointegrated and economically useful out of sample? | Rolling correlation, Engle–Granger tests, stability filters, walk-forward evaluation, and trading-cost modeling | Most candidates are unstable or unprofitable. The limited positive result is exploratory and requires confirmation on untouched data. |
+I examine how much of the measured performance reflects genuine generalization and how much comes from dataset-specific artifacts.
 
-## Engineering background
+[Repository](https://github.com/bockuden/pcap-intrusion-detection) · [Benchmark results](https://github.com/bockuden/pcap-intrusion-detection/blob/main/docs/RESULTS_V0.1.0.md) · [Data card](https://github.com/bockuden/pcap-intrusion-detection/blob/main/docs/DATA_CARD.md)
 
-- 15+ years of professional C# development
-- Browser automation and reliable web data extraction
-- Python, FastAPI, Playwright, and SQLite
-- Resilient workers, retries, idempotency, and checkpoint recovery
-- OpenCV, TensorFlow, and applied machine learning
-- Time-series analysis, econometrics, and quantitative research
-- Reproducible data pipelines and research artifacts
-- University degree in education, specializing in physics and mathematics teaching
+## Applied mathematics & independent research
+
+My academic background in physics, mathematics, and astronomy influences how I approach algorithm design, statistical analysis, and experimental validation.
+
+I use programming and mathematical methods to investigate questions involving financial markets, economic relationships, and infrastructure capacity.
+
+| Research project | Research question | Methods |
+|---|---|---|
+| [Crypto Cointegration](https://github.com/bockuden/crypto-cointegration-research) | Do highly correlated cryptocurrency pairs remain economically useful out of sample? | Cointegration, rolling statistics, walk-forward validation, transaction costs |
+| [OpenAI 30 GW Grid Exposure](https://github.com/bockuden/openai-30gw-grid-exposure) | How could large-scale computing infrastructure affect regional electricity demand? | Scenario modeling, EIA data, sensitivity analysis |
+| [US Fertility, Housing & Income](https://github.com/bockuden/us-fertility-housing-income) | How are housing affordability, income, and fertility related? | Panel data, fixed-effects models, econometrics |
+
+I publish negative and inconclusive findings alongside positive results, documenting assumptions, methodological limitations, and reproducibility instructions.
+
+## Technical expertise
+
+| Area | Technologies & experience |
+|---|---|
+| Languages | Python, C#, C++, SQL |
+| Browser automation | Playwright, Selenium, web scraping |
+| Backend | FastAPI, asyncio, HTTP APIs, Telegram bots |
+| Data storage | SQLite, Redis, ClickHouse |
+| Architecture | Distributed workers, concurrency, fault tolerance, idempotency |
+| Testing | pytest, integration testing, E2E, failure simulation |
+| Infrastructure | Docker, Docker Compose, Ansible, GitHub Actions |
+| Machine learning | TensorFlow, scikit-learn, OpenCV |
+| Mathematics | Statistics, time-series analysis, econometrics, optimization |
+
+## Code review & engineering quality
+
+I am particularly interested in software correctness and the evaluation of AI-generated code.
+
+I focus on the following areas.
+
+- Asynchronous execution, cancellation, and race conditions.
+- Resource management, retry policies, and idempotency.
+- Error handling and recovery strategies.
+- Missing edge cases and regression testing.
+- Data leakage and statistical validity in ML pipelines.
+
+My preferred approach is to reproduce a suspected issue with a minimal test case, explain its impact, implement a correction, and verify the result with regression tests.
+
+## Work with me
+
+Available for international remote contracts, part-time consulting, and project-based work.
+
+- Python and C# software development.
+- Browser automation and web data extraction.
+- AI-generated code evaluation and technical code review.
+- Developer tooling and testing infrastructure.
+- Data engineering, applied ML, and algorithm development.
+
+**Availability** · 10–20 hours per week  
+**Location** · Ukraine · Remote  
+**Time zone** · Kyiv (UTC+2 / UTC+3)
+
+📧 [bockuden@gmail.com](mailto:bockuden@gmail.com)  
+💬 [Telegram — @bockuden](https://t.me/bockuden)
